@@ -1,0 +1,36 @@
+name: Bug report
+description: Something is broken.
+labels: [bug]
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project
+      description: For example "Clear Paper VS Code theme" or a repository name.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The project version, and your app or browser version.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open ...\n2. Click ...\n3. See ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and what happened
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots and logs
+      description: Optional. Remove any private details first.
