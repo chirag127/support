@@ -15,7 +15,7 @@ Issues in a project's own repository are fine too. This repository is the single
 
 ## Projects
 
-- [Clear Paper](https://github.com/chirag127/clear-paper): light, high-contrast theme for VS Code, terminals, browsers and websites.
+- Websites and web tools: [oriz.in](https://oriz.in).
 - VS Code extensions by publisher [Chiragsinghal](https://marketplace.visualstudio.com/publishers/Chiragsinghal) and [chirag127](https://marketplace.visualstudio.com/publishers/chirag127).
 - All other public repositories: [github.com/chirag127](https://github.com/chirag127?tab=repositories).
 
