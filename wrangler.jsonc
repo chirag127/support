@@ -1,0 +1,11 @@
+{
+  // support.oriz.in: static HTML in site/, served by Workers static assets (free tier). No Worker code.
+  "name": "support",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page"
+  },
+  "workers_dev": true,
+  "routes": [{ "pattern": "support.oriz.in", "custom_domain": true }]
+}

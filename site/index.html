@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Support | oriz.in</title>
+<meta name="description" content="Get help with oriz.in tools, VS Code extensions, themes and browser extensions.">
+<link rel="canonical" href="https://support.oriz.in/">
+<style>
+:root {
+  --bg: #ffffff;
+  --surface: #f5f5f2;
+  --text: #111111;
+  --muted: #444444;
+  --link: #0645ad;
+  --border: #c8c8c2;
+  --focus: #b35900;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121212;
+    --surface: #1e1e1e;
+    --text: #f2f2f2;
+    --muted: #c8c8c8;
+    --link: #8ab4ff;
+    --border: #444444;
+    --focus: #ffb366;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121212;
+  --surface: #1e1e1e;
+  --text: #f2f2f2;
+  --muted: #c8c8c8;
+  --link: #8ab4ff;
+  --border: #444444;
+  --focus: #ffb366;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+.container { max-width: 52rem; margin: 0 auto; padding: 0 16px; }
+a { color: var(--link); text-decoration: underline; text-underline-offset: 0.15em; }
+a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.skip-link { position: absolute; left: -999px; top: 0; padding: 0.5rem 1rem; background: var(--bg); }
+.skip-link:focus { left: 16px; top: 8px; z-index: 10; }
+.site-header { border-bottom: 1px solid var(--border); padding: 1rem 0; }
+.site-header p { margin: 0 0 0.5rem; font-size: 1.25rem; }
+.site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
+.site-nav a[aria-current="page"] { font-weight: 700; }
+h1 { font-size: 2rem; line-height: 1.25; margin: 2rem 0 0.75rem; }
+h2 { font-size: 1.5rem; margin: 2.5rem 0 0.75rem; }
+h3 { font-size: 1.2rem; margin: 0 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; margin-top: 1rem; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+.card p { margin: 0 0 0.5rem; }
+.site-footer { border-top: 1px solid var(--border); margin-top: 3rem; padding: 1rem 0; }
+.text-muted { color: var(--muted); }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container">
+    <p><strong>oriz.in Support</strong></p>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="https://oriz.in">oriz.in home</a></li>
+        <li><a href="#help" aria-current="page">Get help</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" class="container">
+  <h1>How can we help?</h1>
+  <p>Find answers, report a problem or ask a question about any oriz.in project.</p>
+
+  <section aria-labelledby="help">
+    <h2 id="help">Get help</h2>
+    <ol>
+      <li>Search <a href="https://github.com/chirag127/support/issues?q=is%3Aissue">existing questions and reports</a>.</li>
+      <li>If nothing matches, <a href="https://github.com/chirag127/support/issues/new/choose">open a new request</a> and pick a form.</li>
+      <li>Name the project and its version. Add steps and a screenshot if you can.</li>
+    </ol>
+    <div class="card-grid">
+      <article class="card"><h3>Report a bug</h3><p>Something is broken or looks wrong.</p><p><a href="https://github.com/chirag127/support/issues/new?template=bug-report.yml">Report a bug</a></p></article>
+      <article class="card"><h3>Ask a question</h3><p>You need help using a project.</p><p><a href="https://github.com/chirag127/support/issues/new?template=question.yml">Ask a question</a></p></article>
+      <article class="card"><h3>Request a feature</h3><p>You want something new.</p><p><a href="https://github.com/chirag127/support/issues/new?template=feature-request.yml">Request a feature</a></p></article>
+    </div>
+  </section>
+
+  <section aria-labelledby="projects">
+    <h2 id="projects">Projects</h2>
+    <ul>
+      <li>Websites and web tools: <a href="https://oriz.in">oriz.in</a>.</li>
+      <li>VS Code extensions by publisher <a href="https://marketplace.visualstudio.com/publishers/Chiragsinghal">Chiragsinghal</a> and <a href="https://marketplace.visualstudio.com/publishers/chirag127">chirag127</a>.</li>
+      <li><a href="https://github.com/chirag127?tab=repositories">All public repositories</a> on GitHub.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="security">
+    <h2 id="security">Security</h2>
+    <p>Do not report security problems in public. Use <a href="https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability">private vulnerability reporting</a> on the project's GitHub repository.</p>
+  </section>
+
+  <section aria-labelledby="contact">
+    <h2 id="contact">Contact</h2>
+    <ul>
+      <li>Website: <a href="https://oriz.in">oriz.in</a></li>
+      <li>GitHub: <a href="https://github.com/chirag127">chirag127</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/chirag127">chirag127</a></li>
+      <li>X: <a href="https://x.com/singhal127">singhal127</a></li>
+    </ul>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container"><p class="text-muted">oriz.in Support. Built by Chirag Singhal.</p></div>
+</footer>
+</body>
+</html>
