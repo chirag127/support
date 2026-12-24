@@ -34,7 +34,7 @@ Do not report security problems in a public issue. Use [private vulnerability re
 
 This repository is also the source for [support.oriz.in](https://support.oriz.in). It replaced the old `oriz-support` repository on 2026-12-11.
 
-- Static HTML in `site/`. No build step and no JavaScript.
+- Static HTML in `site/`. No build step. A small theme listener follows the system preference while preserving explicit light/dark overrides.
 - Hosting: a Cloudflare Worker named `support` that serves `site/` as static assets (free tier). There is no Worker code. Config is in `wrangler.jsonc`.
 - `.github/workflows/deploy.yml` runs `wrangler deploy` on every push to `main` that changes `site/`, `wrangler.jsonc` or the workflow.
 - Secrets: `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` (repo secrets).
